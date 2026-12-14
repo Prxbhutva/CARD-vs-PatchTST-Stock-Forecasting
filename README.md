@@ -112,18 +112,6 @@ CARD's R² is about 1.000 on every stock.
 
 Adding news sentiment and macro indicators, hybrid CARD + PatchTST models, real-time forecasting, RL-based trading strategies, hyperparameter tuning, explainability, and testing on other markets and asset classes.
 
-## Team
-
-| Name | Roll No. |
-|---|---|
-| Saswat Patra | 2305485 |
-| Prabhutva Mehta | 23051439 |
-| Pratik Kumar | 23052177 |
-| Devanshi Mohanty | 23052962 |
-| Sanjolee Singh | 23053157 |
-| Shreejal Sahu | 23053164 |
-
-**Guide:** Dr. Ambika Prasad Mishra, School of Computer Engineering, KIIT
 
 ## References
 
