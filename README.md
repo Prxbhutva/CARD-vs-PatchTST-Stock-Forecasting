@@ -1,7 +1,5 @@
 # Stock Return Forecasting with CARD vs PatchTST
 
-Group 6 project for the Application Development Laboratory, School of Computer Engineering, KIIT Deemed to be University (April 2026), under the guidance of Dr. Ambika Prasad Mishra.
-
 **Full title:** *Stock Return Forecasting Using the Channel Aligned Robust Blend Transformer: A Comparative Analysis with PatchTST*
 
 ## Overview
